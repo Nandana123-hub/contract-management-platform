@@ -1,0 +1,8 @@
+.btn{border:1px solid var(--border);background:var(--panel);color:var(--text);padding:10px 12px;border-radius:12px;font-weight:600;cursor:pointer;transition:transform .05s ease, background .15s ease}
+.btn:active{transform:translateY(1px)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.small{padding:6px 8px;border-radius:10px;font-weight:600;font-size:12px}
+.primary{background:var(--accent);color:white;border-color:transparent}
+.secondary{background:var(--panel);color:var(--text)}
+.danger{background:var(--danger);color:white;border-color:transparent}
+.ghost{background:transparent}

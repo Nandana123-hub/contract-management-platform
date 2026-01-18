@@ -1,0 +1,11 @@
+.shell{min-height:100vh;display:flex;flex-direction:column;background:var(--bg);color:var(--text)}
+.header{display:flex;align-items:center;justify-content:space-between;padding:16px 20px;border-bottom:1px solid var(--border);background:var(--panel)}
+.brand{display:flex;gap:12px;align-items:center}
+.logo{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--accent);color:white;font-weight:700}
+.title{font-weight:700}
+.subtitle{font-size:12px;color:var(--muted)}
+.nav{display:flex;gap:10px;align-items:center}
+.link{padding:8px 10px;border-radius:10px;color:var(--text);text-decoration:none;border:1px solid transparent}
+.active{padding:8px 10px;border-radius:10px;color:var(--text);text-decoration:none;border:1px solid var(--border);background:rgba(0,0,0,0.03)}
+.main{width:min(1100px,92vw);margin:20px auto;flex:1}
+.footer{padding:14px 20px;border-top:1px solid var(--border);text-align:center;font-size:12px;color:var(--muted)}
